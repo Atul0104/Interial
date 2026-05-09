@@ -1,0 +1,196 @@
+html, body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+ .carousel-control-prev, 
+  .carousel-control-next {
+    width: 50px;           /* Circle size */
+    height: 50px;
+    border-radius: 50%;    /* Makes it round */
+    background-color: white; /* Semi-transparent background */
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    filter: invert(1); /* Makes icons white */
+  }
+
+  .carousel-control-prev:hover,
+  .carousel-control-next:hover {
+    background-color: white; /* Darker on hover */
+  }
+
+.carousel-inner img {
+  width: 100%;
+  height: 585px;
+  object-fit: cover;
+
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+#dream {
+  font-size: 55px;
+  color: white;
+  font-family: Cambria, serif;
+}
+
+.find {
+  font-size: 25px;
+  color: white;
+  margin-top: 5px;
+}
+
+.social-icons i {
+  font-size: 35px;
+  color:white;
+  margin: 0 10px;
+}
+
+.imgSection img {
+  width: 100%;
+  height: 250px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.imgSection img:hover {
+  transform: scale(1.03);
+}
+
+.category-box {
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 20px;
+}
+
+/* contact page */
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 10px;
+}
+.contact-form label {
+  font-weight: 600;
+}
+.about-contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 50px;
+  background-color: #f8f9fa;
+}
+.about-box,
+.contact-box {
+  flex: 1 1 45%;
+  background:rgb(235, 230, 222);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.about-box h1,
+.contact-box h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.about-box p {
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+}
+.contact-box form {
+  display: flex;
+  flex-direction: column;
+}
+.contact-box label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+.contact-box input,
+.contact-box textarea {
+  margin-top: 5px;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #1a1919;
+  border-radius: 6px;
+}
+.contact-box button {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #343a40;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.contact-box button:hover {
+  background-color: #212529;
+}
+
+/* for responsive */
+@media (max-width: 768px) {
+  .about-box,
+  .contact-box {
+    flex: 1 1 100%;
+  }
+}
+#inter{
+  position: absolute;
+  height: 80px;
+  background-color: rgb(235, 230, 222);
+}
+#get{
+  position: absolute;
+  border-radius: 5px;
+  height: 40px;
+  font-size: 20px;
+  top: 80px;
+  border-color: white;
+  background-color:rgb(148, 148, 229);
+
+}
+.container img:hover {
+  transform: scale(1.03);
+}
+.click{
+  background-color: rgb(235, 230, 222);
+}
+.kitchen-bg{
+  background-image:url('/kitchen/kitchen.jpg');
+}
+.bedroom-bg{
+  background-image: url('/bedroom/bedroom.jpg');
+}
+.living-bg{
+  background-image: url('/living/living.jpg');
+}
+.balcony-bg{
+  background-image: url('/items/balcony.jpg');
+}
+.kidsroom-bg{
+  background-image: url('/kidsroom/kidsroom-0.jpg');
+}
+.bathroom-bg{
+  background-image: url('/bathroom/bathroom-1.jpg');
+}
+
+
+  

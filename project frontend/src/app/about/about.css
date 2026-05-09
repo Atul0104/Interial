@@ -1,0 +1,63 @@
+.inter {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: rgb(235, 230, 222);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.click {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: #f8f9fa;
+}
+
+.card img {
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+.card img:hover {
+  transform: scale(1.05);
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.click button {
+  transition: all 0.3s ease;
+}
+.click button:hover {
+  background-color: #343a40;
+  color: #fff;
+  transform: scale(1.05);
+}
+#inter::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #333;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.inter {
+  background: linear-gradient(135deg, #ebe6de 0%, #fdfdfd 100%);
+  background-attachment: fixed;
+}

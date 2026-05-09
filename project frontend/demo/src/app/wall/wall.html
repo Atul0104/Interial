@@ -1,0 +1,487 @@
+  <!-- Hero Section -->
+  <section class="hero text-center">
+  <div class="container">
+    <h1>Wall Interior Inspirations</h1>
+    <p class="lead">Redefine your space with stunning wall designs</p>
+    <button class="btn btn-light px-4 py-2 mt-3" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+  </div>
+</section>
+
+
+  <!-- About Section -->
+  <section class="container my-5 mt-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="/wall/wall-2.jpg" class="img-fluid rounded" alt="Wall Concept">
+      </div>
+      <div class="col-md-6">
+        <h2>Why Wall Interiors Matter?</h2>
+        <p>Walls are the canvas of your interior design. From textures to colors and 3D art, they set the tone of your living experience. Enhance your space with unique finishes that reflect your personality.</p>
+        <ul>
+          <li>3D Wall Panels</li>
+          <li>Wallpaper Magic</li>
+          <li>Textured Paints</li>
+          <li>Wooden & Stone Accents</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wall Design Cards -->
+      <h1 class="text-center fw-bold my-5 py-2 bg" >"Popular Wall Design Categories"</h1>
+  <section id="designs" class="container my-5">
+    <div class="row g-4">
+     <!-- Modern Wallpapers Card (Trigger Modal) -->
+<div class="col-md-6 col-lg-4">
+  <a href="javascript:void(0)" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#wallpaperModal">
+    <div class="card shadow-sm p-3 text-center h-100">
+      <img src="/wall/wall-3.jpg" class="card-img-top rounded" alt="Modern Wallpapers">
+      <div class="card-body">
+        <h5 class="card-title">Modern Wallpapers</h5>
+        <p class="card-text">Trendy patterns & textures to give your space a fresh look.</p>
+      </div>
+    </div>
+  </a>
+</div>
+
+<!-- Modern Wallpapers Modal -->
+<div class="modal fade" id="wallpaperModal" aria-labelledby="wallpaperModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content rounded-3 shadow">
+      <div class="modal-header">
+        <div class="modal-header border-0 text-center w-100 d-block">
+          <h3 class="fw-bold">Modern Wallpaper Ideas</h3>
+        </div>
+        <button type="button" class="btn-close position-absolute top-0 end-0 m-2" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Carousel with 3 Cards Per Slide -->
+        <div id="wallpaperCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+            
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-2.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 1">
+                    <h6>Geometric Patterns</h6>
+                    <p class="price">₹12,000</p>
+                     <div>
+                    <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-3.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 2">
+                    <h6>Floral Textures</h6>
+                    <p class="price">₹15,000</p>
+                    <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-4.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 3">
+                    <h6>3D Wallpapers</h6>
+                    <p class="price">₹17,000</p>
+                    <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-5.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 4">
+                    <h6>Minimalist</h6>
+                   <p class="price">₹13,000</p>
+                     <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-6.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 5">
+                    <h6>Marble Effect</h6>
+                     <p class="price">₹9,000</p>
+                    <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-7.jpg" class="img-fluid rounded mb-2" alt="Wallpaper 6">
+                    <h6>Abstract Art</h6>
+                     <p class="price">₹7,000</p>
+                     <div>
+                    <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#wallpaperCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#wallpaperCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+      <!-- Card 2 -->
+<div class="col-md-6 col-lg-4">
+  <a href="javascript:void(0)" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#woodModal">
+    <div class="card shadow-sm p-3 text-center h-100">
+      <img src="/wall/wall-4.jpg" class="card-img-top" alt="Wooden Walls">
+      <div class="card-body">
+        <h5 class="card-title">Wooden Wall Panels</h5>
+        <p class="card-text">Warm, rustic feel for cozy interiors using wooden textures.</p>
+      </div>
+    </div>
+  </a>
+</div>
+
+<!-- Wooden Wall Panels Modal -->
+<div class="modal fade" id="woodModal" aria-labelledby="woodModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content rounded-3 shadow">
+      <div class="modal-header">
+        <div class="modal-header border-0 text-center w-100 d-block">
+          <h3 class="fw-bold">Wooden Wall Panel Ideas</h3>
+        </div>
+        <button type="button" class="btn-close position-absolute top-0 end-0 m-2" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Carousel -->
+        <div id="woodCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-8.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 1">
+                    <h6>Classic Oak Panels</h6>
+                    <p class="price">₹13,000</p>
+                    <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-9.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 2">
+                    <h6>Rustic Pine Finish</h6>
+                     <p class="price">₹17,000</p>
+                     <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now </a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-0.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 3">
+                    <h6>Contemporary Teak</h6>
+                    <p class="price">₹25,000</p>
+                     <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-11.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 4">
+                    <h6>Dark Walnut Panels</h6>
+                   <p class="price">₹22,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-12.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 5">
+                    <h6>3D Wooden Designs</h6>
+                   <p class="price">₹18,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-13.jpg" class="img-fluid rounded mb-2" alt="Wood Panel 6">
+                    <h6>Minimalist Panels</h6>
+                    <p class="price">₹14,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#woodCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#woodCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      
+      <!-- Card 3 -->
+<div class="col-md-6 col-lg-4">
+  <a href="javascript:void(0)" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#wall3DModal">
+    <div class="card shadow-sm p-3 text-center h-100">
+      <img src="/wall/3D.jpeg" class="card-img-top" alt="3D Wall">
+      <div class="card-body">
+        <h5 class="card-title">3D Wall Art</h5>
+        <p class="card-text">Give depth and creativity to your walls with 3D designs.</p>
+      </div>
+    </div>
+  </a>
+</div>
+
+<!-- 3D Wall Art Modal -->
+<div class="modal fade" id="wall3DModal" aria-labelledby="wall3DModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content rounded-3 shadow">
+      <div class="modal-header">
+        <div class="modal-header border-0 text-center w-100 d-block">
+          <h3 class="fw-bold">3D Wall Art Designs</h3>
+        </div>
+        <button type="button" class="btn-close position-absolute top-0 end-0 m-2" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <!-- Carousel -->
+        <div id="wall3DCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-14.jpg" class="img-fluid rounded mb-2" alt="3D Panel 1">
+                    <h6>Geometric 3D</h6>
+                    <p class="price">₹31,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-15.jpg" class="img-fluid rounded mb-2" alt="3D Panel 2">
+                    <h6>Textured Waves</h6>
+                   <p class="price">₹13,000</p>
+                     <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-16.jpg" class="img-fluid rounded mb-2" alt="3D Panel 3">
+                    <h6>Abstract Blocks</h6>
+                    <p class="price">₹16,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-17.jpg" class="img-fluid rounded mb-2" alt="3D Panel 4">
+                    <h6>Diamond 3D</h6>
+                     <p class="price">₹12,000</p>
+                     <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-18.jpg" class="img-fluid rounded mb-2" alt="3D Panel 5">
+                    <h6>Nature-Inspired 3D</h6>
+                     <p class="price">₹29,000</p>
+                    <div>
+                      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card p-3 text-center shadow-sm">
+                    <img src="/wall/w-20.jpg" class="img-fluid rounded mb-2" alt="3D Panel 6">
+                    <h6>Futuristic 3D</h6>
+                    <p class="price">₹34,000</p>
+                    <div>
+                     <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#wall3DCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle p-3"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#wall3DCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle p-3"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+    <section class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">✨ What Our Clients Say ✨</h2>
+    <div class="row g-4">
+      <div class="row">
+        <div class="col-md-4">
+          <p>“Stunning transformation! The 3D walls look fantastic.”</p>
+           <h6 class="fw-bold">- Priya S.</h6>
+        </div>
+        <div class="col-md-4">
+          <p>“Loved the quality and uniqueness. Highly recommended.”</p>
+          <h6 class="fw-bold">- Rahul M.</h6>
+        </div>
+        <div class="col-md-4">
+          <p>“Professional work and aesthetic perfection!”</p>
+          <h6 class="fw-bold">- Ananya K.</h6>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modal1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content p-3">
+        <h5 class="modal-title mb-3">Modern Wallpapers</h5>
+        <img src="/lighting/light-5.jpg" class="modal-img mb-3" alt="Wallpaper">
+        <p>From geometric to floral, wallpapers are versatile and easy to install. Choose peel-and-stick options for DIY transformations or luxurious textures for a refined look.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modal2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content p-3">
+        <h5 class="modal-title mb-3">Wooden Wall Panels</h5>
+        <img src="/lighting/light-5.jpg" class="modal-img mb-3" alt="Wood Wall">
+        <p>Enhance warmth with oak, teak or reclaimed wood panels. Great for accent walls in bedrooms, living rooms or offices.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modal3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content p-3">
+        <h5 class="modal-title mb-3">3D Wall Art</h5>
+        <img src="/lighting/light-5.jpg" class="modal-img mb-3" alt="3D Wall">
+        <p>3D designs play with light and shadows to add visual interest. Perfect for contemporary spaces or feature walls.</p>
+      </div>
+    </div>
+  </div>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

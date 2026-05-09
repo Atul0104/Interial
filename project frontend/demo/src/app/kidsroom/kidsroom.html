@@ -1,0 +1,152 @@
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <h1>Luxury Kidsroom Interiors</h1>
+    <p>Transform your child’s space into a playful, functional, and stylish haven.</p>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img src="/kidsroom/kidsroom-9.jpg" class="img-fluid rounded" alt="Kidsroom Interior">
+    </div>
+    <div class="col-md-6 p-5">
+      <h2 class="section-title text-start">Why Kidsroom Interiors Matter?</h2>
+      <p>A thoughtfully designed kidsroom encourages creativity, learning, and comfort. Our designs balance fun, safety, and style to create the perfect space for your little ones.</p>
+      <ul>
+        <li>Safe & child-friendly furniture</li>
+        <li>Smart storage for toys & books</li>
+        <li>Bright, playful, and calming color schemes</li>
+        <li>Custom themes and creative layouts</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Feature Highlights -->
+<h1 class="text-center fw-bold my-5 py-2 bg">Popular Kidsroom Styles</h1>
+<section id="features" class="bg-light py-3">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Feature 1 -->
+      <div class="col-md-4">
+        <div class="card feature-card shadow-sm">
+          <img src="/kidsroom/kidsroom-3.jpg" class="card-img-top" alt="Minimal Kidsroom">
+          <div class="card-body">
+            <h5 class="card-title">Minimalist Play Zone</h5>
+            <p class="card-text">Open spaces, soft colors, and functional layouts for easy play and learning.</p>
+             <p class="price">₹15L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 2 -->
+
+ <div class="col-md-4">
+        <div class="card feature-card shadow-sm">
+          <img src="/kidsroom/kidsroom-4.jpg" class="card-img-top" alt="Study & Play Combo">
+          <div class="card-body">
+            <h5 class="card-title">Themed Wonderlands</h5>
+            <p class="card-text">Bring your child’s imagination to life with custom themes like space, or princess castles.</p>
+             <p class="price">₹12L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Feature 3 -->
+      <div class="col-md-4">
+        <div class="card feature-card shadow-sm">
+          <img src="/kidsroom/kidsroom-5.jpg" class="card-img-top" alt="Study & Play Combo">
+          <div class="card-body">
+            <h5 class="card-title">Study & Play Fusion</h5>
+            <p class="card-text">A perfect balance of fun and focus with dedicated learning corners and play areas.</p>
+             <p class="price">₹14L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<h1 class="text-center fw-bold my-5 py-2 bg">Inspiration Gallery</h1>
+<section class="container py-3">
+  <div class="row g-4 gallery">
+    <div class="col-sm-6 col-md-4">
+      <img src="/kidsroom/kidsroom-6.jpg" alt="Kidsroom 1">
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <img src="/kidsroom/kidsroom-7.jpg" alt="Kidsroom 2">
+    </div>
+    <div class="col-sm-6 col-md-4">
+      <img src="/kidsroom/kidsroom-8.jpg" alt="Kidsroom 3">
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="text-dark text-center py-5">
+  <div class="container">
+    <h2 class="fw-bold fs-2 mb-3">"Get Expert Kidsroom Design Advice"</h2>
+    <p class="mb-4">Contact us today for a free consultation and explore our unique kidsroom designs tailored to your child’s personality.</p>
+    <button class="btn btn-dark px-4 py-2" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+  </div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your kidsroom needs (max 200 characters)
+          </div>
+          <div class="text-center">
+            <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

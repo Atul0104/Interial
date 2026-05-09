@@ -1,0 +1,117 @@
+<!-- Hero Section -->
+<section class="hero text-center text-white">
+
+
+  <div class="container position-relative py-5">
+    <h1 class="mb-3 garden">🌸 Garden Drift</h1>
+    <p class="lead">Immerse yourself in lush greenery and serene outdoor living spaces</p>
+    <button class="btn btn-light px-4 py-2 mt-0" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+  </div>
+</section>
+
+<!-- Our Products -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h3 class="fw-bold text-center mb-4">Browse the Garden Collection</h3>
+    <p class="text-muted">Handpicked designs to bring nature’s beauty into your home.</p>
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="/lighting/gard-1.png" class="card-img-top" alt="Blooming Bench">
+          <div class="card-body">
+            <h6 class="card-title">Blooming Bench</h6>
+            <p class="price">₹2,45,000</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="/lighting/gar-3.png" class="card-img-top" alt="Rosewood Table">
+          <div class="card-body">
+            <h6 class="card-title">Rosewood Table</h6>
+            <p class="price">₹2,18,000</p>
+            <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="/lighting/ga-1.png" class="card-img-top" alt="Flora Lantern">
+          <div class="card-body">
+            <h6 class="card-title">Flora Lantern</h6>
+            <p class="price">₹1,85,000</p>
+          <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card product-card">
+          <img src="/lighting/gar-5.png" class="card-img-top" alt="Verdant Swing">
+          <div class="card-body">
+            <h6 class="card-title">Verdant Swing</h6>
+            <p class="price">₹1,53,000</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

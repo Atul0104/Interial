@@ -1,0 +1,173 @@
+
+
+<section id="hero" class="hero d-flex align-items-center justify-content-center">
+  <div class="hero-content">
+    <h1 class="display-3 fw-bold room text-dark mx-4 mt-4">Modern Living Room</h1>
+    <p class="lead fw-bold text-li mx-4 mt-4">Interactive, Smart, and Stylish</p>
+    <button class="btn btn-light  text-center mx-5 toggle" (click)="toggleMood()">🌞 Toggle Mood</button>
+  </div>
+</section>
+
+
+<!-- Features Section -->
+<section class="container py-5" id="features">
+  <h2 class="text-center mb-5">Modern Features</h2>
+
+  <div class="row g-4">
+
+    <!-- Minimalist Design Card -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+      <div class="card h-100 shadow-lg" data-bs-toggle="modal" data-bs-target="#minimalistModal" style="cursor: pointer;">
+        <img src="/living/living-10.jpg" class="card-img-top" alt="Minimalist Design">
+        <div class="card-body">
+          <h5 class="card-title">Minimalist Design</h5>
+          <p class="card-text">Elegant designs with space optimization and neutral tones.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Smart Lighting Card -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+      <div class="card h-100 shadow-lg" data-bs-toggle="modal" data-bs-target="#smartLightingModal" style="cursor: pointer;">
+        <img src="/living/living-8.jpg" class="card-img-top" alt="Smart Lighting">
+        <div class="card-body">
+          <h5 class="card-title">Smart Lighting</h5>
+          <p class="card-text">Custom ambient lighting controlled via app or voice.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3D Wall Panels Card -->
+    <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+      <div class="card h-100 shadow-lg" data-bs-toggle="modal" data-bs-target="#wallPanelsModal" style="cursor: pointer;">
+        <img src="/living/living-9.jpg" class="card-img-top" alt="3D Wall Panels">
+        <div class="card-body">
+          <h5 class="card-title">3D Wall Panels</h5>
+          <p class="card-text">Texture-rich panels adding depth and style to your walls.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Minimalist Design Modal -->
+  <div class="modal fade" id="minimalistModal" tabindex="-1" aria-labelledby="minimalistModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="minimalistModalLabel">Minimalist Living Room</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="/living/living-12.jpg" alt="Minimalist Design" class="img-fluid mb-3 rounded shadow h-50">
+          <p>Discover the elegance of minimalist design – clean lines, open space, and a peaceful color palette. Ideal for those who seek a calming yet stylish atmosphere.</p>
+          <ul>
+            <li>Neutral tones (white, beige, grey)</li>
+            <li>Multi-functional furniture</li>
+            <li>Natural lighting emphasis</li>
+            <li>Decluttered and breathable layout</li>
+          </ul>
+          <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Smart Lighting Modal -->
+  <div class="modal fade" id="smartLightingModal" tabindex="-1" aria-labelledby="smartLightingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="smartLightingModalLabel">Smart Lighting</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="/living/living-8.jpg" alt="Smart Lighting" class="img-fluid mb-3 rounded shadow h-50">
+          <p>Experience custom ambient lighting designed to fit every mood and moment. Easily control brightness and color using your mobile device or voice assistant.</p>
+          <ul>
+            <li>Adjustable color temperature</li>
+            <li>Mobile & voice control</li>
+            <li>Energy-efficient LED</li>
+            <li>Scene presets for different times of day</li>
+          </ul>
+          <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3D Wall Panels Modal -->
+  <div class="modal fade" id="wallPanelsModal" tabindex="-1" aria-labelledby="wallPanelsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-md modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="wallPanelsModalLabel">3D Wall Panels</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img src="/living/living-13.jpg" alt="3D Wall Panels" class="img-fluid mb-3 rounded shadow h-50">
+          <p>Enhance your living room with texture-rich 3D wall panels. These add depth, dimension, and a unique personality to your space.</p>
+          <ul>
+            <li>Modern textured look</li>
+            <li>Easy to install</li>
+            <li>Available in various patterns</li>
+            <li>Sound dampening effect</li>
+          </ul>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

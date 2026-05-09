@@ -1,0 +1,164 @@
+<!-- Hero Section -->
+<section class="hero position-relative text-center text-white d-flex align-items-center justify-content-center" >
+  <div class="hero-content position-relative z-1">
+    <h1 class="display-3 fw-bold room text-light">Transform Your Balcony Into a Personal Oasis</h1>
+    <p class="lead">Elevate your space with style and elegance</p>
+    <button class="btn btn-light px-4 py-2" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+  </div>
+</section>
+
+
+<!-- Features Section -->
+ <section><h1 class="text-center fw-bold my-5 py-2 bg" >"Balcony Interior Ideas" </h1></section>
+<section class="container py-2 mt-5">
+  <div class="row g-4">
+    <!-- Feature Card 1 -->
+<div class="col-md-4">
+  <div class="card h-100 shadow-lg" style="cursor:pointer;">
+    <img src="/balcony/balcony-3.png" class="card-img-top" alt="Balcony Greenery">
+    <div class="card-body">
+      <h5 class="card-title">Vertical Greenery</h5>
+      <p class="card-text">Bring nature to your balcony with vertical gardens and potted plants.</p>
+       <p class="price">₹7.5L</p>
+      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Feature Card 2 -->
+<div class="col-md-4">
+  <div class="card h-100 shadow-lg" style="cursor:pointer;">
+    <img src="/balcony/balcony-4.jpg" class="card-img-top" alt="Cozy Seating">
+    <div class="card-body">
+      <h5 class="card-title">Cozy Seating</h5>
+      <p class="card-text">Comfortable seating arrangements for relaxing evenings and coffee mornings.</p>
+       <p class="price">₹13.5L</p>
+      <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Feature Card 3 -->
+<div class="col-md-4">
+  <div class="card h-100 shadow-lg" style="cursor:pointer;">
+    <img src="/balcony/balcony-5.jpg" class="card-img-top" alt="Ambient Lighting">
+    <div class="card-body">
+      <h5 class="card-title">Ambient Lighting</h5>
+      <p class="card-text">Create a magical mood with fairy lights, lanterns, or wall fixtures.</p>
+       <p class="price">₹9.5L</p>
+       <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+    </div>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<!-- Gallery Section -->
+ <section><h1 class="text-center fw-bold my-5 py-2 bg" >"Inspiration Gallery" </h1></section>
+<section class="container py-2">
+  <div class="row g-4">
+    <div class="col-md-4"><img src="/balcony/balcony-6.png" class="img-fluid rounded shadow " alt=""></div>
+    <div class="col-md-4"><img src="/balcony/balcony-7.png" class="img-fluid rounded shadow" alt=""></div>
+    <div class="col-md-4"><img src="/balcony/balcony-8.png" class="img-fluid rounded shadow" alt=""></div>
+  </div>
+</section>
+
+<!-- Greenery Modal -->
+<div class="modal fade" id="greeneryModal" tabindex="-1" aria-labelledby="greeneryModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="greeneryModalLabel">Vertical Greenery</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="/balcony/balcony-6.png" class="img-fluid mb-3 rounded shadow">
+        <p>Enhance your balcony with planters, wall creepers, and green walls to feel closer to nature every day.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Seating Modal -->
+<div class="modal fade" id="seatingModal" tabindex="-1" aria-labelledby="seatingModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="seatingModalLabel">Cozy Seating</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="/balcony/balcony-7.png" class="img-fluid mb-3 rounded shadow">
+        <p>Perfect seating setups like bean bags, wooden chairs or hammocks to unwind with your favorite book.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Lighting Modal -->
+<div class="modal fade" id="lightingModal" tabindex="-1" aria-labelledby="lightingModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-md modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="lightingModalLabel">Ambient Lighting</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <img src="/balcony/balcony-8.png" class="img-fluid mb-3 rounded shadow">
+        <p>From fairy lights to solar lamps, discover lighting ideas to elevate your balcony's night look.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+     <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,54 @@
+ .hero {
+      background: url('/terrace/t-1.jpg') center/cover no-repeat;
+      padding: 225px 0;
+      position: relative;
+      color: white;
+      margin-top: 76px;
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 400px;
+    }
+.garden{
+  position: absolute;
+  top: -50px;
+  justify-content: center;
+  right: 440px;
+}
+.lead{
+  position: absolute;
+  top: 0px;
+  justify-content: center;
+  right: 300px;
+}
+
+    /* Category Cards */
+    .category-card img {
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .category-card img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Product Cards */
+    .product-card {
+      border: none;
+      transition: transform 0.3s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+    .product-card img {
+      border-radius: 10px 10px 0 0;
+    }
+    .price {
+      font-weight: bold;
+      color: #28a745;
+    }
+    .badge-new {
+      background-color: #ff4757;
+    }

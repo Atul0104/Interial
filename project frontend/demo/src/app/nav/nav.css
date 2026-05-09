@@ -1,0 +1,78 @@
+.custom-navbar {
+  background:black;
+  z-index: 999;
+  display: flex;
+  justify-content: space-evenly; 
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 70px;
+  height: 50px;
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+  right: 0px;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.1);
+}
+
+.nav-link {
+  color:white;
+  font-weight: 500;
+  margin-right: 10px;
+  /* transition: color 0.3s, transform 0.3s; */
+}
+
+.nav-link:hover {
+  color:white;
+  transform: translateY(-2px);
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: rgb(241, 233, 214);
+  color: black;
+}
+ /* login button */ 
+.login-btn {
+  color: #fff;
+  background: black;
+  border: none;
+  padding: 5px 15px;
+  text-decoration: none;
+  transition: background-color 0.3s ease-in-out;
+}
+.login-btn:hover {
+  background-color:rgb(73, 73, 73);
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+ 
+  .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .navbar-nav {
+    padding-top: 10px;
+    gap: 100px;
+  }
+}
+.nav-link.active,
+.dropdown-item.active {
+color: aqua;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  
+}
+.navbar-nav .nav-link {
+  padding-top: 0.4rem !important;
+  padding-bottom: 0.4rem !important;
+}
+
+.navbar-nav .dropdown-item {
+  padding-top: 0.35rem !important;
+  padding-bottom: 0.35rem !important;
+}

@@ -1,0 +1,45 @@
+.zoom-hover img {
+      transition: transform 0.4s ease-in-out;
+    }
+    .zoom-hover:hover img {
+      transform: scale(1.05);
+    }
+    .bg{
+        background: url('/bedroom/bedroom-1.jpg') center/cover no-repeat; height: 100vh;
+    }
+    #moodPreview {
+      height: 300px;
+      background-size: cover;
+      background-position: center;
+      margin-bottom: 10px;
+    }
+    #moodText {
+      color: white;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1rem;
+    }
+    .mood-preview {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  transition: background-image 1s ease;
+}
+
+.bg-cover {
+  background-size: cover;
+}
+
+.bg-center {
+  background-position: center;
+}
+
+.transition-bg {
+  transition: background-image 1s ease;
+}
+
+.bg-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.click{
+  background-color: rgb(235, 230, 222);
+}

@@ -1,0 +1,157 @@
+<!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Luxury Bathroom Interiors</h1>
+      <p>Redefine relaxation with our modern, elegant bathroom designs</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="/bathroom/bathroom-4.jpg" class="img-fluid rounded" alt="Bathroom Interior">
+      </div>
+      <div class="col-md-6 p-5">
+        <h2 class="section-title text-start">Why Bathroom Interiors Matter?</h2>
+        <p>A well-designed bathroom adds value and comfort to your home. With our curated styles, you get elegance, utility, and a spa-like vibe — right in your home.</p>
+        <ul>
+          <li>Modern fittings & luxurious tiles</li>
+          <li>Waterproof and functional storage</li>
+          <li>Ambient lighting & ventilation</li>
+          <li>Smart features & personalized layouts</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Highlights -->
+    <h1 class="text-center fw-bold my-5 py-2 bg" >"Popular Bathroom Styles"</h1>
+  <section id="features" class="bg-light py-3">
+    <div class="container">
+     
+      <div class="row g-4">
+        <!-- Feature 1 -->
+        <div class="col-md-4">
+          <div class="card feature-card shadow-sm">
+            <img src="/bathroom/bathroom-5.jpg" class="card-img-top" alt="Minimal Bathroom">
+            <div class="card-body">
+              <h5 class="card-title">Minimalist Design</h5>
+              <p class="card-text">Simple, clean, and functional spaces for modern homes.</p>
+              <p class="price">₹7.5L</p>
+             <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="col-md-4">
+          <div class="card feature-card shadow-sm">
+            <img src="/bathroom/bathroom-6.jpg" class="card-img-top" alt="Luxury Spa Bathroom">
+            <div class="card-body">
+              <h5 class="card-title">Luxury Spa Style</h5>
+              <p class="card-text">Stone finishes, mood lighting & rain showers for a spa-like experience.</p>
+              <p class="price">₹7.5L</p>
+              <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="col-md-4">
+          <div class="card feature-card shadow-sm">
+            <img src="/bathroom/bathroom-2.jpg" class="card-img-top" alt="Wood & Marble">
+            <div class="card-body">
+              <h5 class="card-title">Wood & Marble Fusion</h5>
+              <p class="card-text">Blend of rustic and rich, using natural materials for warmth & luxury.</p>
+              <p class="price">₹7.5L</p>
+               <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+    <h1 class="text-center fw-bold my-5 py-2 bg" >"Inspiration Gallery"</h1>
+  <section class="container py-3">
+  
+    <div class="row g-4 gallery">
+      <div class="col-sm-6 col-md-4">
+        <img src="/bathroom/bathroom-7.jpg" alt="Bathroom 1">
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <img src="/bathroom/bathroom-8.jpg" alt="Bathroom 2">
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <img src="/bathroom/bathroom-0.jpg" alt="Bathroom 3">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+<section class=" text-dark text-center py-5">
+  <div class="container">
+    <h2 class="fw-bold fs-2 mb-3">"Transform Your Bathroom Space"</h2>
+    <p class="mb-4">Discover modern and luxurious bathroom designs that blend comfort with elegance. From stylish vanities to perfect lighting and smart storage solutions, we craft bathrooms that inspire relaxation.</p>
+    <button class="btn btn-dark px-4 py-2" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+  </div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      </div>
+    </div>
+  </div>
+
+
+
+  

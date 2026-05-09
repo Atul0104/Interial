@@ -1,0 +1,166 @@
+
+  <!-- Hero Section -->
+  <div class="hero" id="home">
+    <div>
+      <h1>Design Your Dream Kitchen</h1>
+      <p class="lead ">Functional. Luxurious. Yours.</p>
+       <button class="btn btn-light px-4 py-2" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Book Consultation
+    </button>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <section class="container py-5" id="features">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <div class="feature-icon mb-2">🧱</div>
+        <h5>Space Optimization</h5>
+        <p>Utilize every inch effectively with modular designs.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-icon mb-2">🌞</div>
+        <h5>Light & Air Flow</h5>
+        <p>Layouts built to invite natural light and ventilation.</p>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-icon mb-2">🎨</div>
+        <h5>Modern Aesthetic</h5>
+        <p>Curated color palettes to reflect your taste.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+    <h1 class="text-center fw-bold my-5 py-2 bg" >"Kitchen Gallery"</h1>
+ <section id="gallery" class="container py-3">
+  <div class="row g-4">
+    <div class="col-md-4">
+  <div class="card shadow border-0">
+    <img src="/kitchen/kitchen-6.png" class="card-img-top" alt="Kitchen 1">
+    <div class="card-body">
+      <h5 class="card-title">Luxury Marble Kitchen</h5>
+      <p class="card-text">Elegant & spacious with white marble tops.</p>
+      <!-- <a routerLink="/marble" class="stretched-link"></a> -->
+       <p class="price">₹12L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+    </div>
+  </div>
+</div>
+
+    <div class="col-md-4">
+      <div class="card shadow border-0">
+        <img src="/kitchen/kitchen-3.jpg "class="card-img-top" alt="Kitchen 2">
+        <div class="card-body">
+          <h5 class="card-title">Classic Wooden Design</h5>
+          <p class="card-text">Warm wooden textures for a cozy feel.</p>
+          <!-- <a routerLink="/wooden" class="stretched-link"></a> -->
+            <p class="price">₹14L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card shadow border-0">
+        <img src="/kitchen/kitchen-4.jpg " class="card-img-top" alt="Kitchen 3">
+        <div class="card-body">
+          <h5 class="card-title">Minimalist Kitchen</h5>
+          <p class="card-text">Simple, clean, and highly functional design.</p>
+          <!-- <a routerLink="/mini" class="stretched-link"></a> -->
+            <p class="price">₹13.5L</p>
+           <a class="btn btn-dark btn-sm" routerLink="/from">Book now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+ 
+<!-- registration -->
+
+  <div class="container register">
+    <h1 class="text-center fw-bold">Get in Touch</h1>
+    <form [formGroup]="touchForm" (ngSubmit)="onSubmit()">
+      <div>
+        <label>Name:</label>
+        <input type="text" formControlName="name">
+        <div class="error-message"
+        *ngIf="
+        touchForm.get('name')?.invalid &&
+        touchForm.get('name')?.touched">
+        Name is required</div>
+      </div>
+       <div>  
+        <label>Email:</label>
+        <input type="email" formControlName="email">
+        <div class="error-message"
+        *ngIf="
+        touchForm.get('email')?.invalid &&
+        touchForm.get('email')?.touched">
+        enter valid email</div>
+      </div>
+      <div>  
+        <label>Message:</label>
+        <input type="text" formControlName="messagee">
+        <div class="error-message"
+        *ngIf="
+        touchForm.get('messagee')?.invalid &&
+        touchForm.get('messagee')?.touched">
+        </div>
+      </div>
+
+      <button type="submit" [disabled]="touchForm.invalid">Send</button>
+
+    </form>
+  </div>
+
+ <!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your kidsroom needs (max 200 characters)
+          </div>
+          <div class="text-center">
+            <button class="btn btn-dark mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

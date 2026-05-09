@@ -1,0 +1,54 @@
+/* Container for form */
+form {
+  max-width: 450px;          
+  margin: auto;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-top: 80px;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 3px;
+  display: block;
+  color: #333;
+  font-size: 15px;   /* ✅ keep same font */
+}
+
+/* Inputs and textarea */
+input.form-control,
+textarea.form-control {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 4px 8px;   /* 🔽 reduced padding = less height */
+  font-size: 15px;    /* ✅ keep same font */
+  transition: all 0.3s ease;
+  min-height: 28px;   /* 🔽 smaller height */
+}
+
+textarea.form-control {
+  min-height: 50px;   /* 🔽 shorter textarea */
+}
+
+/* Error message */
+.text-danger {
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+/* Submit button */
+button.btn {
+  width: 100%;
+  font-size: 15px;   /* ✅ keep same font */
+  padding: 8px;      /* 🔽 reduced height */
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+button.btn:hover {
+  transform: translateY(-2px);
+}

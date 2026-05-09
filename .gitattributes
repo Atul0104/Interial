@@ -1,0 +1,40 @@
+# Normalize text files and enforce consistent line endings
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
+*.java text
+*.xml text
+*.html text
+*.css text
+*.scss text
+*.less text
+*.js text
+*.ts text
+*.json text
+*.md text
+*.properties text
+*.yml text
+*.yaml text
+*.txt text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.jar binary
+*.war binary
+*.exe binary
+*.dll binary
+*.mp4 binary
+*.mp3 binary
+*.webp binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.eot binary

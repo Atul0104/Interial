@@ -1,0 +1,81 @@
+<!-- About and Contact Section -->
+
+<section class="about-contact-section mt-5">
+  <div class="about-box">
+    <h1 class="text-center fw-bold">Welcome to Veda-living</h1>
+    <p>
+      Welcome to Veda-living, the world of panache, passion, and perseverance. We strive to elevate your lifestyle with innovative and aesthetic interior designs that reflect your design aspirations.<br><br>
+      We offer design ideas for your living room, bedroom, and kitchen. Our team blends your style with expert guidance for perfect interiors.<br><br>
+      From layout planning to execution including POP, furniture installation, and final touch—Veda-living has you covered.
+    </p>
+  </div>
+
+  <div class="contact-box">
+  <h1 class="text-center fw-bold">Contact Me</h1>
+  <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+    <label>Full Name</label>
+    <input type="text" placeholder="Your Name" formControlName="name">
+    <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+      Name is required (max 15 chars)
+    </div>
+
+    <label>Phone No.</label>
+    <input type="tel" placeholder="Phone Number" formControlName="phone">
+    <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+      Phone is required (10 digits)
+    </div>
+
+    <label>Email</label>
+    <input type="email" placeholder="Email" formControlName="email">
+    <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+      Valid email is required
+    </div>
+    <label>Address</label>
+    <input type="address" placeholder="address" formControlName="address">
+    <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+      Valid email is required
+    </div>
+
+    <label>Message</label>
+    <textarea rows="4" placeholder="Your messagee" formControlName="messagee"></textarea>
+    <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+      Tell us about your needs (max 200 characters)
+    </div>
+
+    <button type="submit" [disabled]="customizedForm.invalid">Send</button>
+  </form>
+</div>
+</section>
+
+
+<section class="contact">
+   <i class="fa-solid fa-headphones icon"></i>
+  <!-- Headings -->
+  <h2 class="fw-bold">Contact us</h2>
+  <h5 class="fw-semibold mt-3">Help is just a click away</h5>
+  <p class="text-muted">Call us anytime between 10am - 7pm</p>
+
+  <!-- Contact Box -->
+  <div class="mx-auto p-4 mt-4 shadow-sm rounded border" style="max-width: 500px;">
+    
+    <div class="d-flex justify-content-between align-items-center border-bottom pb-3 mb-3">
+  <span>Info&#64;veda-living.com</span>
+  <a href="mailto:Info&#64;veda-living.com">
+    <i class="fa-regular fa-envelope box text-black"></i>
+  </a>
+  <i class="bi bi-envelope-fill text-danger fs-5 ms-5"></i>
+</div>
+
+<div class="d-flex justify-content-between align-items-center">
+  <span>8468915055</span>
+  <a href="tel:8468915055">
+    <i class="fa-solid fa-phone call text-black"></i>
+  </a>
+  <i class="bi bi-telephone-fill text-danger fs-5"></i>
+</div>
+
+
+  </div>
+</section>
+

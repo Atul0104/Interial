@@ -1,0 +1,48 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.hero-section .container {
+  z-index: 2;
+  position: relative;
+}
+
+.hero-section::before {
+  
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgb(26, 25, 25);
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+#hero{
+  background-image: url('/living/living-4.jpg'); 
+  height: 100vh; 
+  background-size: cover; 
+  background-attachment: fixed;
+}
+.toggle{
+  position: absolute;
+  justify-content: center;
+  left: 630px;
+}
+.lead{
+  position: absolute;
+  justify-content: center;
+  left: 580px;
+  top: 280px;
+  
+}
+.room{
+  position: absolute;
+  top: 200px;
+  left: 370px;
+}

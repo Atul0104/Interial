@@ -1,0 +1,103 @@
+.bg{
+  background-color: rgb(235, 230, 222);
+}
+
+.hero {
+      background: url('/kitchen/kitchen-8.jpg') center center/cover no-repeat;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      margin-top: 63px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .feature-icon {
+      font-size: 2rem;
+      color: #ff6f61;
+    }
+    .gallery img {
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* registration */
+    
+.register {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background-color: #b8d4f1;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+  font-size: 28px;
+}
+
+form div {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+  border-color: #041f54;
+  outline: none;
+  background-color: #fff;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+button[type="submit"] {
+  display: block;
+  width: 100%;
+  background-color:black;
+  color: #fff;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: black;
+}
+
+button[disabled] {
+  background-color: #727070;
+  cursor: not-allowed;
+}

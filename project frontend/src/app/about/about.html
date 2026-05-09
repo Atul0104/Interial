@@ -1,0 +1,125 @@
+<section class="container mt-4">
+  <div class="row align-items-center g-5 p-4 mt-5">
+    
+    <div class="col-md-5 text-center">
+      <img src="/blog-living.jpg" class="img-fluid border border-dark rounded shadow-sm" style="max-height: 300px; width: 100%;" alt="Veda Living">
+    </div>
+    
+    <div class="col-md-7">
+      <p style="font-size: 20px; font-family: 'Times New Roman', Times, serif; line-height: 1.7;">
+        <strong>Veda-living Interia</strong> is a professional interior design firm in Pune started in 2020. Our designers and design mentors strive for perfection to improve lives. We are committed to creating high-quality home interior designs that balance comfort, practicality, and beauty. We work closely with families to know their lifestyle aspirations to create home interiors that reflect their personalities and upgrade their lifestyles.
+        <br><br>
+        Our mission is to transform ordinary spaces into inspiring environments that bring peace, purpose, and personality to everyday living.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="mx-auto justify-content-center inter m-5">
+  <h1 id="inter" class="text-center py-3"><b>Why choose Veda-living?</b></h1>  
+
+  <div class="container my-4">
+    <div class="row justify-content-center text-center g-4">
+      
+      <div class="col-md-6 col-lg-3 d-flex mb-5">
+        <div class="card h-100 p-3 shadow bg-success-subtle w-100">
+          <img src="/kitchen/about-k.jpg" class="h-50 img-fluid rounded" alt="Our Vision">
+          <h5 class="text-center mt-3"><b>Unparalleled Expertise</b></h5>
+          <p class="text-center">We set the tone of your home with aesthetic designs</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex mb-5">
+        <div class="card h-100 p-3 shadow bg-danger-subtle w-100">
+          <img src="/bedroom/about-b.jpg" class="h-50 img-fluid rounded" alt="Best Design">
+          <div class="card-body">
+            <h5 class="text-center"><b>Best design output</b></h5>
+            <p class="text-center">We bring the best out of homes with bespoke designs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex mb-5">
+        <div class="card h-100 p-3 shadow bg-info-subtle w-100">
+          <img src="/living/about-L.jpg" class="h-75 img-fluid rounded" alt="High Materials">
+          <div class="card-body">
+            <h5 class="text-center"><b>Materials of higher standards</b></h5>
+            <p class="text-center">Drive creativity with quality craftsmanship and reliable materials</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 d-flex mb-5">
+        <div class="card h-100 p-3 shadow bg-primary-subtle w-100">
+          <img src="/balcony/about-balcony.jpg" class="h-50 img-fluid rounded" alt="Solutions">
+          <h5 class="text-center mt-3"><b>End-to-end Solutions</b></h5>
+          <p class="text-center">We create the best home interiors within budget and hand them over on time</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="text-dark text-center py-5 click">
+  <div class="container">
+    <h1 class="mb-4" id="click">"Your Dream Home Interiors is Just a Click Away"</h1>
+    <button class="btn btn-dark px-4 py-2" data-bs-toggle="modal" data-bs-target="#consultationModal">
+      Click Here
+    </button>
+  </div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="consultationModal" tabindex="-1" aria-labelledby="consultationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title" id="consultationModalLabel">Get in Touch</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label class="mt-2">Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger small" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label class="mt-2">Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger small" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label class="mt-2">Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger small" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label class="mt-2">Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger small" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label class="mt-2">Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger small" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+
+          <div class="text-center">
+            <button class="btn btn-dark mt-3 px-4" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

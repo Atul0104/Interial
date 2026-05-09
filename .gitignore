@@ -1,0 +1,37 @@
+# Maven / Java
+project backend/target/
+project backend/.idea/
+project backend/*.iml
+project backend/.classpath
+project backend/.project
+project backend/.settings/
+project backend/.factorypath
+
+# Node / Angular
+project frontend/node_modules/
+project frontend/dist/
+project frontend/.angular/
+project frontend/.idea/
+project frontend/*.log
+project frontend/npm-debug.log*
+project frontend/yarn-debug.log*
+project frontend/yarn-error.log*
+project frontend/coverage/
+project frontend/.cache/
+project frontend/.tmp/
+
+# Build output
+**/target/
+**/dist/
+**/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/

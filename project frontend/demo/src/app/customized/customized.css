@@ -1,0 +1,24 @@
+section {
+  overflow: hidden;
+}
+.custom-margin-top{
+    margin-top: 100px;
+}
+.B{
+    position: relative;
+    top: 10px;
+}
+.click{
+  background-color: rgb(235, 230, 222);
+}
+.get{
+  position: relative;
+  justify-content: center;
+}
+.hover-zoom {
+  transition: transform 0.3s ease-in-out;
+}
+
+.hover-zoom:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,119 @@
+
+<!-- Hero Section -->
+<section class="text-light text-center d-flex align-items-center justify-content-center bg">
+  <div class="container">
+    <h1 class="display-2 fw-bold text-shadow">Modern Bedroom Interiors</h1>
+    <p class="lead">Sleep in luxury. Wake up inspired.</p>
+    <button class="btn btn-light mt-3 px-4 py-2" data-bs-toggle="modal" data-bs-target="#contactModal">Book Consultation</button>
+  </div>
+</section>
+
+<section><h1 class="text-center fw-bold my-5 py-2 click" >"Preview Bedroom Mood" </h1></section>
+<section class="container-fluid py-2 text-center bg-light">
+  <div class="mb-4">
+    <button class="btn btn-outline-dark mx-2" (click)="changeMood('morning')">🌞 Morning</button>
+    <button class="btn btn-outline-dark mx-2" (click)="changeMood('evening')">🌅 Evening</button>
+    <button class="btn btn-outline-dark mx-2" (click)="changeMood('night')">🌙 Night</button>
+  </div>
+
+  <div id="moodPreview" 
+       class="rounded shadow mood-preview bg-cover bg-center transition-bg"
+       [style.background-image]="'url(' + currentMood.image + ')'">
+    <div class="h-100 d-flex align-items-center justify-content-center text-white bg-overlay">
+      <h3 class="display-6 fw-semibold">{{ currentMood.text }}</h3>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Bedroom Styles Section -->
+ <section><h1 class="text-center fw-bold my-5 py-2 click" >"Explore Bedroom Styles" </h1></section>
+<section class="container py-2">
+  <div class="row g-4">
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow zoom-hover h-100 position-relative">
+        <img src="/bedroom/bedroom-5.jpg" class="card-img-top" alt="Minimalist Design">
+        <div class="card-body text-center">
+          <h5 class="card-title">Minimalist Elegance</h5>
+          <p class="card-text">Clean lines, neutral tones, and simple luxury to calm your senses.</p>
+          <a href="/minima" class="stretched-link"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow zoom-hover h-100 position-relative">
+        <img src="/bedroom/bedroom-6.jpg" class="card-img-top" alt="Boho Vibe">
+        <div class="card-body text-center">
+          <h5 class="card-title">Boho Chic</h5>
+          <p class="card-text">Earthy textures and playful accents bring a cozy, creative mood.</p>
+          <a href="/boho" class="stretched-link"></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card shadow zoom-hover h-100 position-relative">
+        <img src="/bedroom/bedroom-7.jpg" class="card-img-top" alt="Luxury Comfort">
+        <div class="card-body text-center">
+          <h5 class="card-title">Luxury Comfort</h5>
+          <p class="card-text">Plush fabrics, rich palettes, and elegant finishes for indulgent rest.</p>
+          <a href="/luxury" class="stretched-link"></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact Modal -->
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-md">
+    <div class="modal-content p-4">
+      <div class="modal-header">
+        <h5 class="modal-title" id="contactModalLabel">Book Your Free Consultation</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <div class="modal-body">
+        <form [formGroup]="customizedForm" (ngSubmit)="onSubmit()">
+
+          <label>Name:</label>
+          <input formControlName="name" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('name')?.touched && customizedForm.get('name')?.invalid">
+            Name is required (max 15 chars)
+          </div>
+
+          <label>Email:</label>
+          <input formControlName="email" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('email')?.touched && customizedForm.get('email')?.invalid">
+            Valid email is required
+          </div>
+
+          <label>Address:</label>
+          <input formControlName="address" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('address')?.touched && customizedForm.get('address')?.invalid">
+            Address is required (max 30 characters)
+          </div>
+
+          <label>Phone:</label>
+          <input formControlName="phone" class="form-control">
+          <div class="text-danger" *ngIf="customizedForm.get('phone')?.touched && customizedForm.get('phone')?.invalid">
+            Phone is required (10 digits)
+          </div>
+
+          <label>Message:</label>
+          <textarea formControlName="messagee" class="form-control"></textarea>
+          <div class="text-danger" *ngIf="customizedForm.get('messagee')?.touched && customizedForm.get('messagee')?.invalid">
+            Tell us about your needs (max 200 characters)
+          </div>
+         <div class="text-center">
+          <button class="btn btn-info mt-3" type="submit" [disabled]="customizedForm.invalid">Submit</button>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>

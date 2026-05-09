@@ -1,0 +1,29 @@
+.bg{
+  background-color: rgb(235, 230, 222);
+}
+
+.hero {
+      background: url('/wall/wall-1.jpg') center/cover no-repeat;
+      color: white;
+      padding: 250px 0;
+      text-shadow: 2px 2px 5px #000;
+    }
+    .hero h1 {
+      font-size: 4rem;
+    }
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .testimonial {
+      background: #f8f9fa;
+      padding: 50px 20px;
+    }
+    .testimonial p {
+      font-style: italic;
+    }
+    .modal-img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
